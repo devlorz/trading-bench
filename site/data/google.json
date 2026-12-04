@@ -6957,43 +6957,34 @@
   "layers": [
     {
       "entry": 86.528,
-      "liq": 48.18078043629566,
-      "mark": 62.383,
+      "liq": 48.181544573795655,
+      "mark": 60.512,
       "notional": 5000,
       "side": "long",
       "symbol": "HYPE",
       "tp": 92.5,
-      "unrealized": -1395.2131102071005
+      "unrealized": -1503.328402366864
     },
-    {
-      "entry": 100.27,
-      "liq": 53.009891126766405,
-      "mark": 60.89,
-      "notional": 5000,
-      "side": "long",
-      "symbol": "SOL",
-      "tp": 104.0,
-      "unrealized": -1963.6980153585318
-    },
+    null,
     {
       "entry": 76936.0,
-      "liq": 39814.678753800035,
-      "mark": 48441.0,
+      "liq": 39815.25400380003,
+      "mark": 44568.0,
       "notional": 5000,
       "side": "long",
       "symbol": "BTC",
       "tp": 78900.0,
-      "unrealized": -1851.8638868670066
+      "unrealized": -2103.566600811064
     },
     {
       "entry": 2223.6,
-      "liq": 1163.1068768205305,
-      "mark": 1506.4,
+      "liq": 1163.1081864062303,
+      "mark": 1401.1,
       "notional": 5000,
       "side": "long",
       "symbol": "ETH",
       "tp": 2305.0,
-      "unrealized": -1612.7001259219282
+      "unrealized": -1849.4783234394677
     }
   ],
   "name": "google",
@@ -7317,6 +7308,18 @@
       "reason": "tp",
       "side": "long",
       "symbol": "BTC"
+    },
+    {
+      "closed_at": "2026-12-04T22:49:00Z",
+      "entry": 100.27,
+      "exit": 52.615,
+      "fees": 2.25,
+      "funding": -16.10749111232174,
+      "opened_at": "2026-10-26T20:22:18Z",
+      "pnl": -2500.0,
+      "reason": "liquidation",
+      "side": "long",
+      "symbol": "SOL"
     }
   ],
   "started_week": "2026-10-26T00:00:00Z",
