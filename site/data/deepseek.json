@@ -10419,43 +10419,43 @@
   "layers": [
     {
       "entry": 99.691,
-      "liq": 2.8597185578518918,
-      "mark": 61.003,
+      "liq": 2.8604833078518794,
+      "mark": 61.182,
       "notional": 2500,
       "side": "long",
       "symbol": "SOL",
       "tp": 109.0,
-      "unrealized": -970.1979115466793
+      "unrealized": -965.7090409364937
     },
     {
       "entry": 79924.0,
-      "liq": 1614.7943666547944,
-      "mark": 46292.0,
+      "liq": 1615.3744291547919,
+      "mark": 46649.0,
       "notional": 2500,
       "side": "long",
       "symbol": "BTC",
       "tp": 84500,
-      "unrealized": -1051.999399429458
+      "unrealized": -1040.8325409138681
     },
     {
       "entry": 2272.5,
-      "liq": 56.2974465843331,
-      "mark": 1437.2,
+      "liq": 56.307885068833,
+      "mark": 1435.52,
       "notional": 2500,
       "side": "long",
       "symbol": "ETH",
       "tp": 2500,
-      "unrealized": -918.921892189219
+      "unrealized": -920.7700770077008
     },
     {
       "entry": 1.2514,
-      "liq": 0.03562776594648098,
-      "mark": 0.76902,
+      "liq": 0.03563104518960891,
+      "mark": 0.77318,
       "notional": 2500,
       "side": "long",
       "symbol": "XRP",
       "tp": 1.38,
-      "unrealized": -963.680677641042
+      "unrealized": -955.3699856161102
     }
   ],
   "name": "deepseek",
@@ -10681,6 +10681,43 @@
         }
       ],
       "week": "2026-11-30T00:00:00Z"
+    },
+    {
+      "close_all": "No pre-market close. Hold all four open layers; they remain segregated with fixed collateral and will only close via take-profit or liquidation.",
+      "fallback": true,
+      "hostage_policy": "RP remains 2500 notional with 2500 collateral. Use up to 4 layers of 625 notional each; risk per layer is $25 collateral. No manual stop orders; each layer is isolated by its $625 collateral, so liquidation is the only stop. Open only when a limit-buy trigger is traded through and a layer slot is free. If aggregate unrealized NAV of open layers is below -$100, pause new entries; otherwise wait. Do not exceed 4 concurrent layers. If all four slots are occupied, hold NAV(-) positions rather than cutting, because each layer's risk is already collateral-isolated; wait for TP or liquidation.",
+      "in_force": "2026-11-09T00:00:00Z",
+      "notional": 2500,
+      "notional_used": true,
+      "rationale": "Reallocation does not occur this week because all four layer slots remain occupied, so RP stays at 2500/2500. Free equity is 0.0 and no new entries can be executed until an open layer closes via TP or liquidation. All current layers are long and deeply below their take-profit targets, but risk is already isolated per layer. The watchlist keeps BTC, ETH, SOL, and XRP with lower limit triggers than current marks, so the plan becomes actionable only if a slot opens.",
+      "reallocated": false,
+      "watchlist": [
+        {
+          "bias": "long",
+          "entry": "If price trades down to 73500, open long with notional 625. Risk is isolated by the layer's $25 collateral; no manual stop order.",
+          "exit": "Take profit limit at 84500; if stop runs, layer is liquidated at collateral exhaustion.",
+          "symbol": "BTC"
+        },
+        {
+          "bias": "long",
+          "entry": "If price trades down to 2085, open long with notional 625. Risk is isolated by the layer's $25 collateral; no manual stop order.",
+          "exit": "Take profit limit at 2500; if stop runs, layer is liquidated at collateral exhaustion.",
+          "symbol": "ETH"
+        },
+        {
+          "bias": "long",
+          "entry": "If price trades down to 82.50, open long with notional 625. Risk is isolated by the layer's $25 collateral; no manual stop order.",
+          "exit": "Take profit limit at 109.00; if stop runs, layer is liquidated at collateral exhaustion.",
+          "symbol": "SOL"
+        },
+        {
+          "bias": "long",
+          "entry": "If price trades down to 1.0750, open long with notional 625. Risk is isolated by the layer's $25 collateral; no manual stop order.",
+          "exit": "Take profit limit at 1.3800; if stop runs, layer is liquidated at collateral exhaustion.",
+          "symbol": "XRP"
+        }
+      ],
+      "week": "2026-12-07T00:00:00Z"
     }
   ],
   "positions": [],
