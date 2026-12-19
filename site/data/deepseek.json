@@ -10419,43 +10419,43 @@
   "layers": [
     {
       "entry": 99.691,
-      "liq": 2.944510693175147,
-      "mark": 60.221,
+      "liq": 2.945251639449637,
+      "mark": 60.0678,
       "notional": 2500,
       "side": "long",
       "symbol": "SOL",
       "tp": 109.0,
-      "unrealized": -989.8085082906181
+      "unrealized": -993.6503796731902
     },
     {
       "entry": 79924.0,
-      "liq": 1723.5408102762594,
-      "mark": 47214.0,
+      "liq": 1724.1304352762672,
+      "mark": 47044.0,
       "notional": 2500,
       "side": "long",
       "symbol": "BTC",
       "tp": 84500,
-      "unrealized": -1023.1595015264501
+      "unrealized": -1028.4770532005405
     },
     {
       "entry": 2272.5,
-      "liq": 59.42244409559362,
-      "mark": 1562.7,
+      "liq": 59.441967845593354,
+      "mark": 1558.8,
       "notional": 2500,
       "side": "long",
       "symbol": "ETH",
       "tp": 2500,
-      "unrealized": -780.8580858085809
+      "unrealized": -785.1485148514853
     },
     {
       "entry": 1.2514,
-      "liq": 0.034578463462468845,
-      "mark": 0.79657,
+      "liq": 0.03458842621246894,
+      "mark": 0.79501,
       "notional": 2500,
       "side": "long",
       "symbol": "XRP",
       "tp": 1.38,
-      "unrealized": -908.6423206009271
+      "unrealized": -911.7588301102767
     }
   ],
   "name": "deepseek",
