@@ -35295,8 +35295,9 @@
   },
   "initial_capital": 10000,
   "last_run": {
-    "status": "ok",
-    "t": "2026-12-29T10:12:41Z",
+    "reason": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "status": "skipped",
+    "t": "2026-12-29T11:11:55Z",
     "type": "tick"
   },
   "leaderboard": [
