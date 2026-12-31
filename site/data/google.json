@@ -6957,34 +6957,34 @@
   "layers": [
     {
       "entry": 86.528,
-      "liq": 48.6088848785796,
-      "mark": 69.596,
+      "liq": 48.6097585910796,
+      "mark": 69.449,
       "notional": 5000,
       "side": "long",
       "symbol": "HYPE",
       "tp": 92.5,
-      "unrealized": -978.4116124260355
+      "unrealized": -986.9059726331365
     },
     null,
     {
       "entry": 76936.0,
-      "liq": 40101.09852264407,
-      "mark": 49512.0,
+      "liq": 40101.71327264407,
+      "mark": 49058.0,
       "notional": 5000,
       "side": "long",
       "symbol": "BTC",
       "tp": 78900.0,
-      "unrealized": -1782.2605802225228
+      "unrealized": -1811.7656233752732
     },
     {
       "entry": 2223.6,
-      "liq": 1170.4201737397393,
-      "mark": 1600.5,
+      "liq": 1170.4223950356295,
+      "mark": 1582.1,
       "notional": 5000,
       "side": "long",
       "symbol": "ETH",
       "tp": 2305.0,
-      "unrealized": -1401.106314085267
+      "unrealized": -1442.4806619895667
     }
   ],
   "name": "google",
